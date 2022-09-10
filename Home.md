@@ -12,7 +12,7 @@
 * data (tuple) | this will be the affected instances
 ### btools.Color
 * data (table) | this will be the affected instances
-* color (color3) or brickcolor | pretty self explanatory
+* color (color3 or brickcolor) | pretty self explanatory
 * al (boolean) | means anti lag to prevent the loop from lagging your client if its too big
 ### btools.Move
 * data (table) | this will be the affected instances
