@@ -2,9 +2,9 @@
 ## Functions:
 ### btools.BtColor
 * color (tuple) | these numbers will be used in brickcolor.new
-###btools.CheckHttp
+### btools.CheckHttp
 * no arguments required
-###btools.SetShiftlockEnabled
+### btools.SetShiftlockEnabled
 * enabled (boolean) | this will define if shiftlock is disabled or enabled
 ### btools.new
 * typ (string) | to get the types use the second returned argument from the loader (Classes)
