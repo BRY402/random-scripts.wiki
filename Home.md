@@ -11,7 +11,7 @@
   Time_Taken: number
   Credits_Used: number
 }
-### bot:Send // Sends a message to the bot
+### bot:Send // Sends a message to the bot (yields)
 * arguments: (msg: string, player: Player (optional))
 * returns: BotResponse: string, Data = {
   Player: Player
